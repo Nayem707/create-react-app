@@ -1,5 +1,4 @@
 .idea/
-.vscode/
 node_modules/
 build/
 .DS_Store
@@ -12,3 +11,7 @@ yarn-debug.log*
 yarn-error.log*
 /.changelog
 .npm/
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+config.bat
